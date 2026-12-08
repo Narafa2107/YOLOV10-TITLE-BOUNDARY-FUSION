@@ -1,6 +1,6 @@
 # P09 — YOLOv10n pada sambungan potongan
 
-Paket pendamping laporan Tahap 2. Jalankan perintah dari folder yang memuat eksperimen.py. Python 3.12 digunakan untuk eksperimen CPU.
+Kelompok 9 tugas proyek deep learning 
 
 ## Reproduksi tabel contoh tanpa instalasi model
 

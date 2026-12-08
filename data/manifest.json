@@ -1,0 +1,119 @@
+{
+  "source": "COCO val2017",
+  "purpose": "Contoh terpilih untuk memeriksa alur; bukan subset evaluasi yang representatif.",
+  "selection": "10 gambar dengan anotasi person/car berarea < 32^2 dan pusat horizontal di 45-55% lebar gambar; urut jumlah anotasi tersebut menurun lalu image_id menaik.",
+  "image_ids": [
+    278749,
+    488592,
+    496722,
+    37689,
+    460147,
+    78565,
+    115946,
+    163057,
+    175438,
+    239274
+  ],
+  "images": [
+    {
+      "license": 1,
+      "file_name": "000000278749.jpg",
+      "coco_url": "http://images.cocodataset.org/val2017/000000278749.jpg",
+      "height": 333,
+      "width": 500,
+      "date_captured": "2013-11-17 05:39:26",
+      "flickr_url": "http://farm4.staticflickr.com/3132/3170435549_0dc46decf3_z.jpg",
+      "id": 278749
+    },
+    {
+      "license": 5,
+      "file_name": "000000488592.jpg",
+      "coco_url": "http://images.cocodataset.org/val2017/000000488592.jpg",
+      "height": 640,
+      "width": 480,
+      "date_captured": "2013-11-15 03:19:18",
+      "flickr_url": "http://farm4.staticflickr.com/3201/2729006923_2090a46424_z.jpg",
+      "id": 488592
+    },
+    {
+      "license": 4,
+      "file_name": "000000496722.jpg",
+      "coco_url": "http://images.cocodataset.org/val2017/000000496722.jpg",
+      "height": 360,
+      "width": 640,
+      "date_captured": "2013-11-17 10:39:05",
+      "flickr_url": "http://farm2.staticflickr.com/1106/3172117736_32ba3d5fc1_z.jpg",
+      "id": 496722
+    },
+    {
+      "license": 5,
+      "file_name": "000000037689.jpg",
+      "coco_url": "http://images.cocodataset.org/val2017/000000037689.jpg",
+      "height": 426,
+      "width": 640,
+      "date_captured": "2013-11-20 08:36:41",
+      "flickr_url": "http://farm7.staticflickr.com/6067/6116422514_1229d359a5_z.jpg",
+      "id": 37689
+    },
+    {
+      "license": 1,
+      "file_name": "000000460147.jpg",
+      "coco_url": "http://images.cocodataset.org/val2017/000000460147.jpg",
+      "height": 424,
+      "width": 640,
+      "date_captured": "2013-11-17 19:36:09",
+      "flickr_url": "http://farm9.staticflickr.com/8457/8053677163_d4c8f416be_z.jpg",
+      "id": 460147
+    },
+    {
+      "license": 7,
+      "file_name": "000000078565.jpg",
+      "coco_url": "http://images.cocodataset.org/val2017/000000078565.jpg",
+      "height": 499,
+      "width": 640,
+      "date_captured": "2013-11-17 22:00:34",
+      "flickr_url": "http://farm2.staticflickr.com/1299/4603303064_8d415a5200_z.jpg",
+      "id": 78565
+    },
+    {
+      "license": 1,
+      "file_name": "000000115946.jpg",
+      "coco_url": "http://images.cocodataset.org/val2017/000000115946.jpg",
+      "height": 640,
+      "width": 480,
+      "date_captured": "2013-11-16 18:08:04",
+      "flickr_url": "http://farm1.staticflickr.com/11/12517280_65a1991227_z.jpg",
+      "id": 115946
+    },
+    {
+      "license": 1,
+      "file_name": "000000163057.jpg",
+      "coco_url": "http://images.cocodataset.org/val2017/000000163057.jpg",
+      "height": 480,
+      "width": 640,
+      "date_captured": "2013-11-22 18:53:50",
+      "flickr_url": "http://farm3.staticflickr.com/2201/2376047270_4d1758945b_z.jpg",
+      "id": 163057
+    },
+    {
+      "license": 5,
+      "file_name": "000000175438.jpg",
+      "coco_url": "http://images.cocodataset.org/val2017/000000175438.jpg",
+      "height": 468,
+      "width": 640,
+      "date_captured": "2013-11-24 12:18:03",
+      "flickr_url": "http://farm9.staticflickr.com/8315/8013060462_4cdf330e98_z.jpg",
+      "id": 175438
+    },
+    {
+      "license": 3,
+      "file_name": "000000239274.jpg",
+      "coco_url": "http://images.cocodataset.org/val2017/000000239274.jpg",
+      "height": 640,
+      "width": 581,
+      "date_captured": "2013-11-18 03:40:24",
+      "flickr_url": "http://farm8.staticflickr.com/7416/10079494584_8dd76f48cb_z.jpg",
+      "id": 239274
+    }
+  ]
+}
